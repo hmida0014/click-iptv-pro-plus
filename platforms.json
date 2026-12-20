@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "platforms": {
+    "hbo": {
+      "rows": [
+        {
+          "title": "Prestige Drama",
+          "movies": [
+            {
+              "title": "Charade",
+              "year": 1963,
+              "genre": "Romance Thriller",
+              "duration": "113 min",
+              "description": "Audrey Hepburn and Cary Grant in a witty Paris mystery. Public domain.",
+              "poster": "https://archive.org/services/img/charade_202604",
+              "url": "https://archive.org/download/charade_202604/Charade.ia.mp4"
+            },
+            {
+              "title": "Great Expectations",
+              "year": 1946,
+              "genre": "Drama",
+              "duration": "113 min",
+              "description": "David Lean's acclaimed adaptation of Dickens' novel. Public domain.",
+              "poster": "https://archive.org/services/img/GreatExpectations1946",
+              "url": "https://archive.org/download/GreatExpectations1946/GreatExpectations1946.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Crime Stories",
+          "movies": [
+            {
+              "title": "The Stranger",
+              "year": 1946,
+              "genre": "Thriller",
+              "duration": "91 min",
+              "description": "Orson Welles directs and stars as a fugitive Nazi hunter target. Public domain.",
+              "poster": "https://archive.org/services/img/TheStranger_0",
+              "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp4"
+            },
+            {
+              "title": "Suddenly",
+              "year": 1954,
+              "genre": "Thriller",
+              "duration": "75 min",
+              "description": "Frank Sinatra as a would-be presidential assassin. Public domain.",
+              "poster": "https://archive.org/services/img/suddenly",
+              "url": "https://archive.org/download/suddenly/suddenly.mp4"
+            },
+            {
+              "title": "The Big Combo",
+              "year": 1955,
+              "genre": "Film Noir",
+              "duration": "87 min",
+              "description": "A detective obsesses over bringing down a crime boss. Public domain.",
+              "poster": "https://archive.org/services/img/The_Big_Combo_1955",
+              "url": "https://archive.org/download/The_Big_Combo_1955/Big_Combo_1955.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "apple": {
+      "rows": [
+        {
+          "title": "Sci-Fi Worlds",
+          "movies": [
+            {
+              "title": "Tears of Steel",
+              "year": 2012,
+              "genre": "Sci-Fi",
+              "duration": "12 min",
+              "description": "Scientists in Amsterdam stage a plan to save the future from robots. Blender open movie (CC-BY).",
+              "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tos-poster.png/500px-Tos-poster.png",
+              "url": "https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4"
+            },
+            {
+              "title": "Elephants Dream",
+              "year": 2006,
+              "genre": "Sci-Fi",
+              "duration": "11 min",
+              "description": "A journey inside a strange, infinite machine. The first Blender open movie (CC-BY).",
+              "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Elephants_Dream_-_Emo_and_Proog.png/960px-Elephants_Dream_-_Emo_and_Proog.png",
+              "url": "https://archive.org/download/ElephantsDream/ed_hd.mp4"
+            },
+            {
+              "title": "Teenagers from Outer Space",
+              "year": 1959,
+              "genre": "Sci-Fi",
+              "duration": "85 min",
+              "description": "A young alien defies orders to destroy Earth. Public domain cult classic.",
+              "poster": "https://archive.org/services/img/teenagers_from_outerspace",
+              "url": "https://archive.org/download/teenagers_from_outerspace/Teenagers_from_Outer_Space_512kb.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Great Adventures",
+          "movies": [
+            {
+              "title": "Killers from Space",
+              "year": 1954,
+              "genre": "Sci-Fi",
+              "duration": "71 min",
+              "description": "Peter Graves uncovers an alien invasion plot. Public domain.",
+              "poster": "https://archive.org/services/img/Killers_from_space",
+              "url": "https://archive.org/download/Killers_from_space/Killers_from_space.mp4"
+            },
+            {
+              "title": "The Lost World",
+              "year": 1925,
+              "genre": "Adventure",
+              "duration": "68 min",
+              "description": "Dinosaurs roam in the first great monster movie. Public domain.",
+              "poster": "https://archive.org/services/img/lost_world",
+              "url": "https://archive.org/download/lost_world/lost_world.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "netflix": {
+      "rows": [
+        {
+          "title": "Trending Now",
+          "movies": [
+            {
+              "title": "Night of the Living Dead",
+              "year": 1968,
+              "genre": "Horror",
+              "duration": "96 min",
+              "description": "George Romero's landmark zombie film. Public domain.",
+              "poster": "https://archive.org/services/img/NightOfTheLivingDead-MPEG",
+              "url": "https://archive.org/download/NightOfTheLivingDead-MPEG/NightOfTheLivingDead_512kb.mp4"
+            },
+            {
+              "title": "House on Haunted Hill",
+              "year": 1959,
+              "genre": "Horror",
+              "duration": "75 min",
+              "description": "Vincent Price offers $10,000 to survive a night in a haunted house. Public domain.",
+              "poster": "https://archive.org/services/img/house_on_haunted_hill_ipod",
+              "url": "https://archive.org/download/house_on_haunted_hill_ipod/house_on_haunted_hill_512kb.mp4"
+            },
+            {
+              "title": "McLintock!",
+              "year": 1963,
+              "genre": "Western Comedy",
+              "duration": "127 min",
+              "description": "John Wayne and Maureen O'Hara in a rowdy western comedy. Public domain.",
+              "poster": "https://archive.org/services/img/mclintok_widescreen",
+              "url": "https://archive.org/download/mclintok_widescreen/McLintock_512kb.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Popular Classics",
+          "movies": [
+            {
+              "title": "His Girl Friday",
+              "year": 1940,
+              "genre": "Comedy",
+              "duration": "92 min",
+              "description": "Cary Grant and Rosalind Russell in the fastest screwball comedy ever made. Public domain.",
+              "poster": "https://archive.org/services/img/his_girl_friday",
+              "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp4"
+            },
+            {
+              "title": "Kansas City Confidential",
+              "year": 1952,
+              "genre": "Film Noir",
+              "duration": "99 min",
+              "description": "An ex-cop framed for murder hunts the real killers. Public domain.",
+              "poster": "https://archive.org/services/img/KansasCityConfidential720p",
+              "url": "https://archive.org/download/KansasCityConfidential720p/KansasCityConfidential1952-720p_512kb.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "prime": {
+      "rows": [
+        {
+          "title": "Free Movies",
+          "movies": [
+            {
+              "title": "Big Buck Bunny",
+              "year": 2008,
+              "genre": "Animation",
+              "duration": "10 min",
+              "description": "A giant rabbit takes revenge on three bullying rodents. Blender Foundation open movie (CC-BY).",
+              "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Big_buck_bunny_poster_big.jpg/500px-Big_buck_bunny_poster_big.jpg",
+              "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4"
+            },
+            {
+              "title": "Royal Wedding",
+              "year": 1951,
+              "genre": "Musical",
+              "duration": "92 min",
+              "description": "Fred Astaire dances on the ceiling in this joyful musical. Public domain.",
+              "poster": "https://archive.org/services/img/royal_wedding",
+              "url": "https://archive.org/download/royal_wedding/royal_wedding.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Mystery & Shorts",
+          "movies": [
+            {
+              "title": "Sherlock Holmes and the Secret Weapon",
+              "year": 1943,
+              "genre": "Mystery",
+              "duration": "68 min",
+              "description": "Basil Rathbone as Sherlock Holmes against Moriarty. Public domain.",
+              "poster": "https://archive.org/services/img/secret_weapon",
+              "url": "https://archive.org/download/secret_weapon/sherlock_holmes_and_the_secret_weapon.mp4"
+            },
+            {
+              "title": "Duck and Cover",
+              "year": 1951,
+              "genre": "Documentary",
+              "duration": "9 min",
+              "description": "Bert the Turtle teaches Cold War civil defense. Public domain (Prelinger).",
+              "poster": "https://archive.org/services/img/DuckandC1951",
+              "url": "https://archive.org/download/DuckandC1951/DuckandC1951.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "shahid": {
+      "rows": [
+        {
+          "title": "Classic Cinema",
+          "movies": [
+            {
+              "title": "Cyrano de Bergerac",
+              "year": 1950,
+              "genre": "Drama",
+              "duration": "113 min",
+              "description": "Jose Ferrer as the poet-swordsman with the famous nose. Public domain.",
+              "poster": "https://archive.org/services/img/Cyrano_DeBergerac",
+              "url": "https://archive.org/download/Cyrano_DeBergerac/Cyrano_De_Bergerac.mp4"
+            },
+            {
+              "title": "Meet John Doe",
+              "year": 1941,
+              "genre": "Drama",
+              "duration": "123 min",
+              "description": "Frank Capra's story of an ordinary man who becomes a symbol. Public domain.",
+              "poster": "https://archive.org/services/img/meet_john_doe",
+              "url": "https://archive.org/download/meet_john_doe/meet_john_doe.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Golden Age Stories",
+          "movies": [
+            {
+              "title": "Abraham Lincoln",
+              "year": 1930,
+              "genre": "Biography",
+              "duration": "85 min",
+              "description": "D.W. Griffith's portrait of Abraham Lincoln. Public domain.",
+              "poster": "https://archive.org/services/img/abraham_lincoln",
+              "url": "https://archive.org/download/abraham_lincoln/abraham_lincoln.mp4"
+            },
+            {
+              "title": "The Iron Mask",
+              "year": 1929,
+              "genre": "Adventure",
+              "duration": "72 min",
+              "description": "Douglas Fairbanks as D'Artagnan in the Musketeers finale. Public domain.",
+              "poster": "https://archive.org/services/img/iron_mask",
+              "url": "https://archive.org/download/iron_mask/iron_mask.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "watchit": {
+      "rows": [
+        {
+          "title": "Comedy Night",
+          "movies": [
+            {
+              "title": "My Favorite Brunette",
+              "year": 1947,
+              "genre": "Comedy",
+              "duration": "87 min",
+              "description": "Bob Hope as a photographer mistaken for a detective. Public domain.",
+              "poster": "https://archive.org/services/img/my_favorite_brunette",
+              "url": "https://archive.org/download/my_favorite_brunette/my_favorite_brunette.mp4"
+            },
+            {
+              "title": "The Flying Deuces",
+              "year": 1939,
+              "genre": "Comedy",
+              "duration": "68 min",
+              "description": "Laurel and Hardy join the Foreign Legion. Public domain.",
+              "poster": "https://archive.org/services/img/TheFlyingDeuces",
+              "url": "https://archive.org/download/TheFlyingDeuces/The_Flying_Deuces.mp4"
+            },
+            {
+              "title": "The General",
+              "year": 1926,
+              "genre": "Silent Comedy",
+              "duration": "79 min",
+              "description": "Buster Keaton chases his stolen locomotive in a silent masterpiece. Public domain.",
+              "poster": "https://archive.org/services/img/BusterKeatonTheGeneral1926",
+              "url": "https://archive.org/download/BusterKeatonTheGeneral1926/Buster%20Keaton%20-%20The%20General%20(1926).mp4"
+            }
+          ]
+        },
+        {
+          "title": "Family Time",
+          "movies": [
+            {
+              "title": "The Little Princess",
+              "year": 1939,
+              "genre": "Family",
+              "duration": "93 min",
+              "description": "Shirley Temple stars as a little girl left at a boarding school. Public domain.",
+              "poster": "https://archive.org/services/img/little_princess",
+              "url": "https://archive.org/download/little_princess/little_princess.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "crunchyroll": {
+      "rows": [
+        {
+          "title": "Animation Spotlight",
+          "movies": [
+            {
+              "title": "Sintel",
+              "year": 2010,
+              "genre": "Fantasy",
+              "duration": "15 min",
+              "description": "A young woman searches for the dragon she once rescued. Blender Foundation open movie (CC-BY).",
+              "poster": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Sintel_poster.jpg",
+              "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
+            },
+            {
+              "title": "Sita Sings the Blues",
+              "year": 2008,
+              "genre": "Animation",
+              "duration": "82 min",
+              "description": "A dazzling animated retelling of the Ramayana set to 1920s jazz vocals. CC0.",
+              "poster": "https://archive.org/services/img/Sita_Sings_the_Blues",
+              "url": "https://archive.org/download/Sita_Sings_the_Blues/Sita_Sings_the_Blues_small.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Heroes & Classics",
+          "movies": [
+            {
+              "title": "Superman: Mechanical Monsters",
+              "year": 1941,
+              "genre": "Animation",
+              "duration": "10 min",
+              "description": "Superman battles giant robots in the classic Fleischer cartoon. Public domain.",
+              "poster": "https://archive.org/services/img/Superman_Mechanical-Monsters",
+              "url": "https://archive.org/download/Superman_Mechanical-Monsters/CARTOON-Superman_Mechanical-Monsters.mp4"
+            },
+            {
+              "title": "Gulliver's Travels",
+              "year": 1939,
+              "genre": "Animation",
+              "duration": "76 min",
+              "description": "Gulliver washes ashore in Lilliput in this classic animated feature. Public domain.",
+              "poster": "https://archive.org/services/img/Gullivers_Travels-1939",
+              "url": "https://archive.org/download/Gullivers_Travels-1939/GulliversTravels-1939.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "osn": {
+      "rows": [
+        {
+          "title": "Horror Classics",
+          "movies": [
+            {
+              "title": "Nosferatu",
+              "year": 1922,
+              "genre": "Horror",
+              "duration": "94 min",
+              "description": "The original vampire film, a silent expressionist classic. Public domain.",
+              "poster": "https://archive.org/services/img/nosferatu-1922_202006",
+              "url": "https://archive.org/download/nosferatu-1922_202006/Nosferatu%20(1922).ia.mp4"
+            },
+            {
+              "title": "Carnival of Souls",
+              "year": 1962,
+              "genre": "Horror",
+              "duration": "83 min",
+              "description": "A church organist is haunted by a mysterious figure. Public domain.",
+              "poster": "https://archive.org/services/img/CarnivalofSouls",
+              "url": "https://archive.org/download/CarnivalofSouls/CarnivalOfSouls.mp4"
+            },
+            {
+              "title": "The Phantom of the Opera",
+              "year": 1925,
+              "genre": "Horror",
+              "duration": "106 min",
+              "description": "Lon Chaney as the Phantom of the Paris Opera. Public domain.",
+              "poster": "https://archive.org/services/img/ThePhantomoftheOpera",
+              "url": "https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Dark Thrillers",
+          "movies": [
+            {
+              "title": "The Cabinet of Dr. Caligari",
+              "year": 1920,
+              "genre": "Horror",
+              "duration": "51 min",
+              "description": "The defining German expressionist nightmare. Public domain.",
+              "poster": "https://archive.org/services/img/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari",
+              "url": "https://archive.org/download/DasKabinettdesDoktorCaligariTheCabinetofDrCaligari/The_Cabinet_of_Dr._Caligari_512kb.mp4"
+            },
+            {
+              "title": "Detour",
+              "year": 1945,
+              "genre": "Film Noir",
+              "duration": "68 min",
+              "description": "A hitchhiker's life spirals into doom in this noir essential. Public domain.",
+              "poster": "https://archive.org/services/img/Detour",
+              "url": "https://archive.org/download/Detour/Detour.mp4"
+            }
+          ]
+        }
+      ]
+    },
+    "disney": {
+      "rows": [
+        {
+          "title": "Family Adventures",
+          "movies": [
+            {
+              "title": "Jungle Book",
+              "year": 1942,
+              "genre": "Adventure",
+              "duration": "105 min",
+              "description": "Sabu as Mowgli in the Technicolor Jungle Book. Public domain.",
+              "poster": "https://archive.org/services/img/JungleBook",
+              "url": "https://archive.org/download/JungleBook/Jungle_Book.mp4"
+            },
+            {
+              "title": "20,000 Leagues Under the Sea",
+              "year": 1916,
+              "genre": "Adventure",
+              "duration": "99 min",
+              "description": "Captain Nemo's Nautilus in the silent Jules Verne epic. Public domain.",
+              "poster": "https://archive.org/services/img/20000LeaguesUndertheSea",
+              "url": "https://archive.org/download/20000LeaguesUndertheSea/20000_Leagues_Under_the_Sea_512kb.mp4"
+            }
+          ]
+        },
+        {
+          "title": "Vintage Shorts",
+          "movies": [
+            {
+              "title": "A Case of Spring Fever",
+              "year": 1940,
+              "genre": "Documentary",
+              "duration": "8 min",
+              "description": "Coily the spring sprite in a beloved industrial short. Public domain (Prelinger).",
+              "poster": "https://archive.org/services/img/CaseofSp1940",
+              "url": "https://archive.org/download/CaseofSp1940/CaseofSp1940.mp4"
+            },
+            {
+              "title": "About Bananas",
+              "year": 1935,
+              "genre": "Documentary",
+              "duration": "11 min",
+              "description": "A vintage United Fruit tour of the banana trade. Public domain (Prelinger).",
+              "poster": "https://archive.org/services/img/AboutBan1935",
+              "url": "https://archive.org/download/AboutBan1935/AboutBan1935.mp4"
+            },
+            {
+              "title": "Design for Dreaming",
+              "year": 1956,
+              "genre": "Documentary",
+              "duration": "9 min",
+              "description": "A dreamy 1956 vision of the car of the future. Public domain (Prelinger).",
+              "poster": "https://archive.org/services/img/Designfo1956",
+              "url": "https://archive.org/download/Designfo1956/Designfo1956.mp4"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
